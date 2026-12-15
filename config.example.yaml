@@ -1,0 +1,6 @@
+# Example configuration for daily-claim-mechanism-auditor.
+# All numbers below are examples only, not recommendations.
+
+# Gap in days at or above which the last success counts as stale.
+# Must be an integer >= 2.
+stale_after_days: 3  # example: 3
